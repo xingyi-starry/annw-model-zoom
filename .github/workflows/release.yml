@@ -39,7 +39,7 @@ jobs:
       - name: Build, package and validate
         shell: pwsh
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_PACKAGES_TOKEN || github.token }}
         run: .\package.ps1 -GameReferencesTag game-1.0.12
       - name: Publish GitHub release
         shell: pwsh

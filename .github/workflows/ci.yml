@@ -35,7 +35,7 @@ jobs:
       - name: Build, package and validate
         shell: pwsh
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_PACKAGES_TOKEN || github.token }}
         run: .\package.ps1 -GameReferencesTag game-1.0.12
       - name: Upload build packages
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
