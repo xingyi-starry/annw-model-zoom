@@ -23,7 +23,7 @@ New-Item -ItemType Directory -Path $outputRoot -Force | Out-Null
 $archivePath = Join-Path $outputRoot "XingyiStarry-Model-Zoom-$version-annw.zip"
 $entryName = 'BepInEx/plugins/XingyiStarry.ModelZoom/XingyiStarry.ModelZoom.dll'
 Add-Type -AssemblyName System.IO.Compression
-$fileStream = [IO.File]::Open($archivePath, [IO.FileMode]::Create, [IO.FileAccess]::ReadWrite, [IO.FileShare]::None)
+$fileStream = [IO.File]::Open($archivePath, [IO.FileMode]::CreateNew, [IO.FileAccess]::ReadWrite, [IO.FileShare]::None)
 try {
     $archive = [IO.Compression.ZipArchive]::new($fileStream, [IO.Compression.ZipArchiveMode]::Create, $false)
     try {

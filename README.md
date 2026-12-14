@@ -6,6 +6,8 @@
 
 ## 安装
 
+也可直接在 [ANNW Mod Manager](https://github.com/xingyi-starry/annw-mod-manager/releases/latest) 中安装。
+
 从 [GitHub Releases](https://github.com/xingyi-starry/annw-model-zoom/releases/latest) 下载 `XingyiStarry-Model-Zoom-<版本>-annw.zip`。此包只包含插件 DLL，需要 Windows x64 游戏已安装 BepInEx 5。
 
 退出游戏，将 ZIP 内的 `BepInEx` 目录解压到 `AnnW.exe` 所在目录，然后重新启动游戏并进入战斗。不要将仓库源码或整个下载 ZIP 当作插件目录复制。
