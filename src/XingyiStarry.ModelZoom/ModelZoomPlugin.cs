@@ -3,7 +3,7 @@ using HarmonyLib;
 
 namespace XingyiStarry.ModelZoom;
 
-[BepInPlugin("xingyistarry.modelzoom", "XingyiStarry Model Zoom", "0.1.0")]
+[BepInPlugin("xingyistarry.modelzoom", "XingyiStarry Model Zoom", "0.1.1")]
 public sealed class ModelZoomPlugin : BaseUnityPlugin
 {
     private Harmony? harmony;

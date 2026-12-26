@@ -1,6 +1,6 @@
 # XingyiStarry Model Zoom
 
-《湮灭之战》1.0.12 的独立 BepInEx 5 mod。单位模型切换为兵牌的相机高度阈值增加 40%。倍率硬编码，无配置文件，不依赖 MP、Rebalance 或 EarlyPatcher。
+《湮灭之战》1.0.13 的独立 BepInEx 5 mod。单位模型切换为兵牌的相机高度阈值增加 40%。倍率硬编码，无配置文件，不依赖 MP、Rebalance 或 EarlyPatcher。
 
 插件在游戏场景初始化时将原版 `zoom_2d_height` 乘以 `1.4`。模型、兵牌及护盾显示继续使用原版切换逻辑。
 
@@ -16,7 +16,7 @@
 
 ## 从源码构建
 
-需要 .NET SDK 8。默认构建使用 `game-references.json` 固定并校验的 1.0.12 游戏程序集，并获取、校验官方 BepInEx 5.4.23.5；游戏 DLL 和 BepInEx 文件不会进入插件输出。
+需要 .NET SDK 8。默认构建使用 `game-references.json` 固定并校验的 1.0.13 游戏程序集，并获取、校验官方 BepInEx 5.4.23.5；游戏 DLL 和 BepInEx 文件不会进入插件输出。
 
 ```powershell
 .\build.ps1 -Configuration Release
